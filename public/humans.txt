@@ -1,0 +1,15 @@
+/* EQUIPO */
+Diseño y desarrollo: Diego Said Anaya Mancilla
+Sitio: https://diegosaid.com
+Rol: Fundador de Mundo Cognitivo
+Firma: https://mundocognitivo.com
+Ubicación: Puerto Vallarta, Jalisco, México
+
+/* SITIO */
+Última actualización: 2026/11/27
+Idioma: Español
+Estándares: HTML5, CSS3, JSON-LD
+Componentes: Nuxt 3 (generación estática), Vue 3, Tailwind CSS, Fuse.js, Vitest
+Hospedaje: Cloudflare Pages
+Datos: Secretaría de Educación Pública (SEP), copia histórica
+Código: https://github.com/redcpp/universidades-nuxt

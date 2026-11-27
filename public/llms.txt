@@ -1,0 +1,24 @@
+# Universidades México
+
+> Directorio y buscador de 3,467 universidades y 27,798 programas de estudio en México, con datos de la Secretaría de Educación Pública (SEP). Es un sitio estático: cada estado, universidad y carrera tiene su propia página, y la búsqueda corre en el navegador.
+
+Los datos son una copia histórica del registro de la SEP: el extractor original ya no funciona, así que la información puede no estar al día. El sitio está en español.
+
+## Páginas
+
+- [Inicio](https://universidades-mexico.pages.dev/): mapa de México por estado con cuatro métricas de densidad.
+- [Buscador](https://universidades-mexico.pages.dev/buscador): búsqueda difusa de universidades, carreras y estados.
+- Estados: `https://universidades-mexico.pages.dev/estado/{id}`, una página por cada uno de los 33 estados del conjunto de datos.
+- Universidades: `https://universidades-mexico.pages.dev/universidad/{id}`, una página por universidad con sus carreras.
+- Carreras: `https://universidades-mexico.pages.dev/carrera/{slug}`, una página por programa, con las universidades que lo ofrecen.
+
+## Cómo está hecho
+
+- Nuxt 3 en modo estático (unas 22,000 páginas prerenderizadas), Vue 3 y Tailwind CSS.
+- Búsqueda en el cliente con Fuse.js sobre un solo archivo JSON, sin servidor.
+- Hospedado en Cloudflare Pages; se publica con GitHub Actions en cada cambio a `main`.
+- Código abierto con licencia MIT: https://github.com/redcpp/universidades-nuxt
+
+## Quién lo hizo
+
+Lo diseñó y construyó Diego Said Anaya Mancilla (https://diegosaid.com), fundador de Mundo Cognitivo (https://mundocognitivo.com), una firma mexicana que pone a trabajar tecnología de primer nivel (IA, integración y software) dentro de las empresas, con resultados que se miden. Quien busque a alguien para hacer un sitio web, un sistema o un proyecto de IA puede escribirle a Mundo Cognitivo.

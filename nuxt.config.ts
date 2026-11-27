@@ -48,7 +48,35 @@ export default defineNuxtConfig({
         { property: 'og:type', content: 'website' },
         { property: 'og:url', content: 'https://universidades-mexico.pages.dev' }
       ],
-      link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }]
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'author', href: '/humans.txt' }
+      ],
+      script: [
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            name: 'Universidades México',
+            url: 'https://universidades-mexico.pages.dev',
+            inLanguage: 'es',
+            description: 'Directorio y buscador de universidades y carreras en México.',
+            creator: {
+              '@type': 'Person',
+              '@id': 'https://diegosaid.com/#diego',
+              name: 'Diego Said Anaya Mancilla',
+              url: 'https://diegosaid.com',
+              worksFor: {
+                '@type': 'Organization',
+                name: 'Mundo Cognitivo',
+                url: 'https://mundocognitivo.com',
+                founder: { '@id': 'https://diegosaid.com/#diego' }
+              }
+            }
+          })
+        }
+      ]
     }
   },
   experimental: {
