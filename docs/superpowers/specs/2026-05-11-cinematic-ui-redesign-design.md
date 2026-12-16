@@ -2,7 +2,7 @@
 
 **Date:** 2026-05-11
 **Status:** Design approved, ready for implementation plan
-**Author:** Diego Said Anaya Mancilla (with Claude)
+**Author:** Diego A (with Claude)
 
 ---
 

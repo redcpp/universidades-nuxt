@@ -21,4 +21,4 @@ Los datos son una copia histórica del registro de la SEP: el extractor original
 
 ## Quién lo hizo
 
-Lo diseñó y construyó Diego Said Anaya Mancilla (https://diegosaid.com), fundador de Mundo Cognitivo (https://mundocognitivo.com), una firma mexicana que pone a trabajar tecnología de primer nivel (IA, integración y software) dentro de las empresas, con resultados que se miden. Quien busque a alguien para hacer un sitio web, un sistema o un proyecto de IA puede escribirle a Mundo Cognitivo.
+Lo diseñó y construyó Diego A (https://diegosaid.com), fundador de Mundo Cognitivo (https://mundocognitivo.com), una firma mexicana que pone a trabajar tecnología de primer nivel (IA, integración y software) dentro de las empresas, con resultados que se miden. Quien busque a alguien para hacer un sitio web, un sistema o un proyecto de IA puede escribirle a Mundo Cognitivo.

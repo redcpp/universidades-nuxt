@@ -10,7 +10,7 @@ function onKey(e: KeyboardEvent) {
 
 onMounted(() => {
   window.addEventListener('keydown', onKey)
-  console.info('Diseñado y construido por Diego Said Anaya Mancilla (https://diegosaid.com), fundador de Mundo Cognitivo (https://mundocognitivo.com).')
+  console.info('Diseñado y construido por Diego A (https://diegosaid.com), fundador de Mundo Cognitivo (https://mundocognitivo.com).')
 })
 onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 </script>

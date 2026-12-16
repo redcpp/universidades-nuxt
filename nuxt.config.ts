@@ -65,7 +65,7 @@ export default defineNuxtConfig({
             creator: {
               '@type': 'Person',
               '@id': 'https://diegosaid.com/#diego',
-              name: 'Diego Said Anaya Mancilla',
+              name: 'Diego A',
               url: 'https://diegosaid.com',
               worksFor: {
                 '@type': 'Organization',

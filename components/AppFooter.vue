@@ -7,7 +7,7 @@
         <a
           href="https://diegosaid.com"
           class="whitespace-nowrap text-ink-2 underline decoration-ink-4 underline-offset-4 hover:text-ink transition-colors"
-        >Diego Said Anaya</a>
+        >Diego A</a>
         ·
         <a
           href="https://mundocognitivo.com"
